@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+}
+header {
+  background-color: #1565c0;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 15px;
+}
+.catalogo h2 {
+  text-align: center;
+}
+#lista-servicos {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+}
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.icone {
+  font-size: 60px;
+  margin-top: 10px;
+}
+.card h3 {
+  margin: 12px 0;
+}
+.descricao {
+  color: #555;
+  font-size: 15px;
+  flex-grow: 1;
+}
+.preco {
+  color: #1565c0;
+  font-size: 20px;
+  font-weight: bold;
+}
+.card button {
+  padding: 10px 15px;
+  background: #1565c0;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.card button:hover {
+  background: #0d47a1;
+}
+.inicio {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 40px 20px;
+  text-align: center;
+}
+.inicio p {
+  max-width: 500px;
+  margin: 0 auto 25px;
+  color: #555;
+  line-height: 1.5;
+}
+.botao {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #1565c0;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.botao:hover {
+  background: #0d47a1;
+}
+.voltar {
+  text-align: center;
+  margin-top: 30px;
+}
+.voltar a {
+  color: #1565c0;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #e4e8ed;
+}
